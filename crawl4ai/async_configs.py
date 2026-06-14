@@ -1517,7 +1517,7 @@ class CrawlerRunConfig():
         max_retries: int = 0,
         fallback_fetch_function: Optional[Callable[[str], Awaitable[str]]] = None,
     ):
-        # TODO: Planning to set properties dynamically based on the __init__ signature
+        # Initialize properties based on __init__ signature
         self.url = url
         self.base_url = base_url  # Base URL for markdown link resolution
 
